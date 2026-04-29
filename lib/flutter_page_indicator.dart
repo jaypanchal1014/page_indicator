@@ -1,5 +1,7 @@
-/// A Calculator.
-class Calculator {
-  /// Returns [value] plus 1.
-  int addOne(int value) => value + 1;
-}
+library flutter_page_indicator;
+
+export 'src/page_indicator.dart';
+export 'src/indicator_type.dart';
+export 'src/dot_indicator.dart';
+export 'src/worm_indicator.dart';
+export 'src/indicator_utils.dart';
